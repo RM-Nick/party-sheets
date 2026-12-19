@@ -1,0 +1,1 @@
+{"name":"party-sheets-worker","private":true,"type":"module","scripts":{"build":"node build.mjs","deploy":"node build.mjs && wrangler deploy"},"dependencies":{"bcryptjs":"^2.4.3"},"devDependencies":{"wrangler":"^4.176.0"}}

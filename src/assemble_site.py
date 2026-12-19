@@ -20,13 +20,10 @@ html=f'''<!doctype html>
 {css}</style></head><body>
 <div class="wrap" id="app"><p class="note" style="padding-top:20vh;text-align:center">Loading…</p></div>
 <nav class="tabs" id="tabs" aria-label="Sections" hidden></nav>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
 <script>window.RULES={rules};</script>
 <script>{open('chars.js').read()}</script>
-<script>{open('backend_supabase.js').read()}</script>
+<script>{open('backend_cf.js').read()}</script>
 <script>{open('app.js').read()}</script>
 </body></html>'''
 open('site/index.html','w').write(html)
-t=html.replace('<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>','<script>'+open('mock_supabase.js').read()+'</script>')
-open('out/site_test.html','w').write(t)
 print(len(html))
